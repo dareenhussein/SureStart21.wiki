@@ -1,0 +1,3 @@
+Day 4: February 11, 2021
+
+Question 1-Think about a real-world problem and see if you can find a dataset that has the characteristics of the data of that problem. Then, think about the deep learning algorithm that you would likely use to develop a solution to it. Outline why you picked a particular approach. This is the dataset I found related to 3D object detection: https://www.kaggle.com/c/3d-object-detection-for-autonomous-vehicles. I chose it since I found an interest about autonomous vehicles and randomly moving objects around it. This real world problem would help drivers be more aware of their surroundings and potentially prevent accidents caused by unpredictable obstacles.
