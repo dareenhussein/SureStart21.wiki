@@ -1,0 +1,5 @@
+Day 3: February 10, 2021
+
+Question 1-What are “Tensors” and what are they used for in Machine Learning? A tensor is a data structure, and a mathematical representation of a physical entity that may be characterized by magnitude and multiple directions. They can be represented by an array of numbers. They are commonly referred to as multidimensional arrays. You can use the TensorFlow library do to numerical computations, which in itself doesn’t seem all too special, but these computations are done with data flow graphs. In these graphs, nodes represent mathematical operations, while the edges represent the data, which usually are multidimensional data arrays or tensors, that are communicated between these edges.
+
+Question 2-What did you notice about the computations that you ran in the TensorFlow programs in the tutorial? It was noticed that you must define the loss function before training the model. This is because the loss must be calculated prior to the execution of the optimizer since the optimizer is seeking to minimize loss.
