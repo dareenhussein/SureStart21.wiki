@@ -1,0 +1,3 @@
+Day 1: February 8, 2021
+
+I am very delighted and thrilled to be joining this year cohort of the program. It’s my first time attending actual workshops and seminars about Machine Learning and Artificial Intelligence. I hope that by the end of this program I more knowledgable and skilled in other fields with a fruitful environment of expertise and mentors. I aim to end this program with more confidence in talking and getting deeper in such important topics as ML and AI especially that I ma taking a deep learning course this semester in my university too.
