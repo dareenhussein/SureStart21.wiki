@@ -1,4 +1,4 @@
-Day 9 February 17, 2021
+Day 9 February 16, 2021
 
 Question 1-How do you think Machine Learning or AI concepts were utilized in the design of this game?
 
