@@ -1,0 +1,9 @@
+Day 9 February 17, 2021
+
+Question 1-How do you think Machine Learning or AI concepts were utilized in the design of this game?
+
+It was trained to mimic my decision taking in highring the people, however, at the beginning I had more skilled orange people than blue one, therefore it went on favoring the orange over the blue more than their cv. The unknowns and the biased environment can make well-intentioned decisions biased. The game aims to explain how the misuse of AI can make machines inherit human biases and further inequality. Much of the public debate on AI has presented it as a threat imposed on us, rather than one that we have agency over. When a program learns from years of data, we need to question the data it is learning from. Just because a decision is presented as 'automated' doesn't mean it is right or objective.
+
+Question 2-Can you give a real-world example of a biased machine learning model, and share your ideas on how you make this model more fair, inclusive, and equitable? Please reflect on why you selected this specific biased model.
+
+Bias in the Facebook ads. In 2019, Facebook was allowing its advertisers to intentionally target adverts according to gender, race, and religion. For instance,  women were prioritized in job adverts for roles in nursing or secretarial work, whereas job ads for janitors and taxi drivers had been mostly shown to men, in particular men from minority backgrounds. Theoretically, this can be solved by clean the training dataset from conscious and unconscious assumptions on race, gender, or other ideological concepts, to be able to build an AI system that makes unbiased data-driven decisions. As a result, Facebook will no longer allow employers to specify age, gender or race targeting in its ads. This is one of the models that I faced personally and was very irritating to me as an idea. There was no reason for being gender specific in general jobs. 
