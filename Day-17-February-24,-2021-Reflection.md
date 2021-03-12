@@ -1,0 +1,5 @@
+Day 17 February 24, 2021
+
+Predict house prices using a simple CNN model using this dataset. Check out this article for a tutorial. 
+
+Colab Link: https://colab.research.google.com/drive/1HdAzsZugUPXgwUWuZXDafE9qoWrrKvfU?usp=sharing
