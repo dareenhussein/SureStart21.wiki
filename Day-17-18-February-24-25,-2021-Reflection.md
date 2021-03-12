@@ -1,4 +1,4 @@
-Day 17 February 24, 2021
+Day 17/18 February 24/25, 2021
 
 Predict house prices using a simple CNN model using this dataset. Check out this article for a tutorial. 
 
