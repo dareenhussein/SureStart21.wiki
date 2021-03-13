@@ -4,4 +4,4 @@ Build a gender classification model from either of these two datasets: facial im
 
 Colab Link: https://colab.research.google.com/drive/10Gd5Gs1-x2_ck4DIFiLsemZpvPq0xsFp?usp=sharing
 
-NOTE THAT** you will need to upload "images.jpg"
+NOTE THAT** you will need to upload "images.jpg" and "age_gender.csv".
